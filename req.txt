@@ -1,0 +1,5 @@
+streamlit 
+langchain
+dotenv
+langchain_huggingface
+PyPDF2
