@@ -3,3 +3,6 @@ langchain
 dotenv
 langchain_huggingface
 PyPDF2
+langchain-community
+langchain-huggingface
+huggingface_hub
