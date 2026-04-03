@@ -5,9 +5,7 @@ from langchain_huggingface import HuggingFaceEndpoint, ChatHuggingFace
 from langchain_core.prompts import PromptTemplate
 import PyPDF2
 
-load_dotenv()
-os.environ["HUGGINGFACEHUB_API_TOKEN"] = os.getenv("HF")
-
+os.environ["HUGGINGFACEHUB_API_TOKEN"] = st.secrets["HUGGINGFACEHUB_API_TOKEN"]
 # -------- MODEL --------
 model = HuggingFaceEndpoint(
     repo_id="deepseek-ai/DeepSeek-V3",  
